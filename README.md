@@ -1,3 +1,5 @@
+**中文** | [English](README.en.md)
+
 # Agent Thinking Skills
 
 这个仓库提供两个中文 Skill，一个通过互动练习检验你能否独立解题，另一个精简 AI 提示词并保留关键要求。
