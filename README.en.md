@@ -46,7 +46,7 @@ The original asked for statistical charts and conclusions, and clearly required 
 Take Codex, which supports Agent Skills, as the example. Open a terminal in the parent directory of your target project and run the command below to download the repository.
 
 ```bash
-git clone https://github.com/aprcity914/agent-thinking-skills.git
+git clone https://github.com/Apricity914/agent-thinking-skills.git
 ```
 
 Go back to the **root of the target project** and run the commands below in PowerShell. The two projects should be in the same parent directory. If you only need one Skill, keep only the corresponding copy command. If a directory with the same name already exists, check your local changes first.

@@ -46,7 +46,7 @@
 以支持 Agent Skills 的 Codex 为例。在目标项目的上一级目录打开终端，运行下面的命令下载仓库。
 
 ```bash
-git clone https://github.com/aprcity914/agent-thinking-skills.git
+git clone https://github.com/Apricity914/agent-thinking-skills.git
 ```
 
 回到**目标项目根目录**，在 PowerShell 中运行下面的命令。两个项目应在同一上级目录下。只需一个 Skill 时，保留对应的复制命令即可。若存在同名目录，先核对本地修改。
