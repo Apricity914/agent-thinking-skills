@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minimal Sufficient Constraints"
+  short_description: "Design concise, sufficient and testable AI instructions"
+  default_prompt: "Use $minimal-sufficient-constraints to refine my prompt or project instructions."

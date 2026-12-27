@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structured Learning Mentor"
+  short_description: "Plan and sustain interactive skill-building courses"
+  default_prompt: "Use $structured-learning-mentor to create or continue an interactive learning project."
